@@ -1,0 +1,86 @@
+﻿Kotoba Walk V5.0  |  Materials and audio
+
+Photo textures, tree materials and sky panoramas from Poly Haven.
+CC0 1.0   https://polyhaven.com/license
+Creative Commons   https://creativecommons.org/publicdomain/zero/1.0/
+
+The game uses the diffuse channels of 20 surfaces, trunk, leaves and opacity from the jacaranda asset, and two tonemapped sky panoramas. UV mapping, scaling, shading and sea reflections are implemented in the game.
+
+Asphalt 02  /  Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+
+Japanese Cedar Planks  /  Charlotte Baglioni, Rico Cilliers
+https://polyhaven.com/a/japanese_cedar_planks
+
+White Plaster 02  /  Rob Tuytel
+https://polyhaven.com/a/white_plaster_02
+
+Brick Wall 003  /  Rob Tuytel, Dimitrios Savva
+https://polyhaven.com/a/brick_wall_003
+
+Grey Roof Tiles  /  Rob Tuytel
+https://polyhaven.com/a/grey_roof_tiles
+
+Pavement 03  /  Dario Barresi, Charlotte Baglioni
+https://polyhaven.com/a/pavement_03
+
+Grass Ground  /  Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+
+Concrete Panels  /  Amal Kumar
+https://polyhaven.com/a/concrete_panels
+
+Hinoki Planks  /  Charlotte Baglioni
+https://polyhaven.com/a/hinoki_planks
+
+Brushed Concrete   /  Dario Barresi, Dimitrios Savva
+https://polyhaven.com/a/brushed_concrete
+
+Dark Wood  /  Dario Barresi, Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/dark_wood
+
+Ceramic Roof 01  /  Rob Tuytel
+https://polyhaven.com/a/ceramic_roof_01
+
+Japanese Stone Wall  /  Rico Cilliers, Charlotte Baglioni, Dario Barresi
+https://polyhaven.com/a/japanese_stone_wall
+
+Denim Fabric  /  Rob Tuytel
+https://polyhaven.com/a/denim_fabric
+
+Floor Tiles 04  /  Rob Tuytel
+https://polyhaven.com/a/floor_tiles_04
+
+Cobblestone 01  /  Rob Tuytel
+https://polyhaven.com/a/cobblestone_01
+
+Wood Floor Deck  /  Dimitrios Savva
+https://polyhaven.com/a/wood_floor_deck
+
+Gravelly Sand  /  Dario Barresi
+https://polyhaven.com/a/gravelly_sand
+
+Painted Metal Shutter  /  Dario Barresi, Rico Cilliers, Charlotte Baglioni
+https://polyhaven.com/a/painted_metal_shutter
+
+Dark Brick Wall  /  Dario Barresi, Dimitrios Savva
+https://polyhaven.com/a/dark_brick_wall
+
+Kloofendal 48d Partly Cloudy (Pure Sky)  /  Greg Zaal, Jarod Guest
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Qwantani Dusk 2 (Pure Sky)  /  Greg Zaal, Jarod Guest
+https://polyhaven.com/a/qwantani_dusk_2_puresky
+
+Jacaranda Tree  /  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/jacaranda_tree
+
+Audio
+V4.5 music, ambient recordings, short effects and welcome lines were generated with OpenAI Sound. Recorded takes were segmented, gain-adjusted and faded for game playback. Selected voice lines were trimmed and adjusted in speed and pitch. The existing Japanese dialogue bank comes from Kotoba Walk V4. The two newly saved private voice profiles and audio continuation files are not part of this distribution. No music or assets from the referenced games were used.
+
+Tracks by ID
+0 Town, 1 City, 2 Cafe, 3 Sushi and fishing, 4 Bakery, 5 Books and home, 6 Diner, 7 Flowers, 8 Electronics, 9 Hotel, 10-12 Waterfront, village and city ambience, 13-25 UI, transaction, door, train and fishing cues, 26 Pharmacy, 27 Bathhouse, 28 Clothing, 29 Bank, 30 Post office, 31 Cinema, 32 Travel office, 33 Market. welcome0 through welcome15 follow the shop order in World.cs.
+
+
+V5.0 shop dialogue
+OpenAI Sound provided two new Japanese performances using the existing fictional shop voices. The game includes twelve short reaction clips edited from those performances. Only the finished takes are distributed. The V4.5 hotel, sushi bar and cinema welcome recordings were remastered from their original takes. The dialogue bank has 63 adjusted entries for those shops, the station and two groups of passersby. Their vocal levels and spectral balance were adjusted without rewriting the lines.
