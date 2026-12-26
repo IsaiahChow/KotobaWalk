@@ -4,9 +4,9 @@
 
 ## 下载和运行
 
-在 GitHub 仓库页面点击 Code → Download ZIP 下载整个仓库，解压后进入 V5 文件夹。由于游戏和源码较大，文件保存在 [下载分片](下载分片/) 中。
+[下载 Windows 游戏 Kotoba5.exe](https://github.com/IsaiahChow/KotobaWalk/releases/download/v5/Kotoba5.exe) · [下载完整源码](https://github.com/IsaiahChow/KotobaWalk/releases/download/v5/Kotoba5_Source.zip)
 
-在 V5 文件夹打开 PowerShell，运行 ` .\合并下载.ps1 `（去掉命令两端空格）。脚本按顺序合并并校验 SHA256，生成 Kotoba5.exe 和 Kotoba5_Source.zip。双击 Kotoba5.exe 游玩。需要 Windows x64、.NET Framework 4.8 和 OpenGL。
+下载 EXE 后双击运行。需要 Windows x64、.NET Framework 4.8 和 OpenGL。游戏不需要联网。
 
 ## 本版内容
 

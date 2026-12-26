@@ -2,9 +2,9 @@
 
 在风见町经营一天的生活，用日语买饭、送货、问路，坐地铁去星见中央。想慢一点，可以去海边钓鱼，或者沿六条日语线索收集旅行印章。
 
-**[下载 Windows 游戏](https://github.com/IsaiahChow/KotobaWalk/raw/refs/heads/main/V4.5/Kotoba4.5.exe)**　[下载完整源码](https://github.com/IsaiahChow/KotobaWalk/raw/refs/heads/main/V4.5/Kotoba4.5_Source.zip)　[更新日志和操作说明](更新日志.txt)　[素材来源](素材来源.txt)
+**[下载 Windows 游戏](https://github.com/IsaiahChow/KotobaWalk/releases/download/v4.5/Kotoba4.5.exe)**　[下载完整源码](https://github.com/IsaiahChow/KotobaWalk/releases/download/v4.5/Kotoba4.5_Source.zip)　[更新日志和操作说明](更新日志.txt)　[素材来源](素材来源.txt)
 
-双击 Kotoba4.5.exe 即可运行，游戏不需要联网。程序约 151 MB，源码包约 113 MB。两份大文件使用 Git LFS 保存。直接下载请使用上方链接。使用 Git 克隆时需要启用 Git LFS。
+下载 Kotoba4.5.exe 后双击运行。需要 Windows x64、.NET Framework 4.8 和 OpenGL。游戏不需要联网。
 
 ![风见町商店街](Kotoba4.5.png)
 
